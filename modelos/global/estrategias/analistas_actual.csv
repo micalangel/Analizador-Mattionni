@@ -39,14 +39,14 @@ LYFT,Lyft,0.00625
 PANW,Palo Alto Networks,0.00625
 SNOW,Snowflake,0.00625
 MSFT,Microsoft,0.00625
-XOM,ExxonMobil,0.00625
-ABBV,AbbVie,0.00625
+UNH,UnitedHealth,0.00625
 JNJ,Johnson & Johnson,0.00625
 PG,Procter & Gamble,0.00625
 HD,Home Depot,0.00625
 COST,Costco,0.00625
 WMT,Walmart,0.00625
 CVX,Chevron,0.00625
+XOM,ExxonMobil,0.00625
 MA,Mastercard,0.00625
 ABNB,Airbnb,0.00625
 V,Visa,0.00625
@@ -56,23 +56,23 @@ BRK-B,Berkshire Hathaway,0.00625
 TSLA,Tesla,0.00625
 META,Meta (Facebook),0.00625
 AMZN,Amazon,0.00625
+ABBV,AbbVie,0.00625
 MRK,Merck,0.00625
 PFE,Pfizer,0.00625
 ABT,Abbott,0.00625
-TMO,Thermo Fisher,0.00625
 PLTR,Palantir,0.00625
 TXN,Texas Instruments,0.00625
 QCOM,Qualcomm,0.00625
 AMD,AMD,0.00625
+CSCO,Cisco,0.00625
 PYPL,PayPal,0.00625
 BLK,BlackRock,0.00625
 CMCSA,Comcast,0.00625
 DIS,Disney,0.00625
 SBUX,Starbucks,0.00625
-MCD,McDonald's,0.00625
-PEP,PepsiCo,0.00625
 KO,Coca-Cola,0.00625
 BMY,Bristol-Myers Squibb,0.00625
 GILD,Gilead,0.00625
 AMGN,Amgen,0.00625
+TMO,Thermo Fisher,0.00625
 U,Unity Software,0.00625
