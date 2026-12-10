@@ -7,10 +7,10 @@ hasta,2026-12-31
 desde_aprendiz,2002-01-31
 elegida_hoy,Tendencia (media de 10 meses)
 corte_mitades,2014-12-31
-liquidez_hoy,0.4722222222222222
-aprendiz_rent_anual,0.07796801135739018
-aprendiz_volatilidad,0.0996564994861697
-aprendiz_sharpe,0.8054966670698257
+liquidez_hoy,0.4444444444444444
+aprendiz_rent_anual,0.07803784283498616
+aprendiz_volatilidad,0.09965703213863251
+aprendiz_sharpe,0.8061472535181121
 aprendiz_max_caida,-0.2180102249995456
 aprendiz_meses_positivos,0.7033333333333334
 aprendiz_anios,25.0
@@ -20,9 +20,9 @@ ambicioso_sharpe,0.7632802478156934
 ambicioso_max_caida,-0.26275839844095816
 ambicioso_meses_positivos,0.6533333333333333
 ambicioso_anios,25.0
-referencia_rent_anual,0.07490860988494763
-referencia_volatilidad,0.13493601815840714
-referencia_sharpe,0.6055589553577255
+referencia_rent_anual,0.07495688500013142
+referencia_volatilidad,0.1349344995316846
+referencia_sharpe,0.6058993547856936
 referencia_max_caida,-0.5223924048195505
 referencia_meses_positivos,0.6466666666666666
 referencia_anios,25.0
