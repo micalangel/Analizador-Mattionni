@@ -8,10 +8,10 @@ desde_aprendiz,2002-01-31
 elegida_hoy,Momentum con filtro de mercado · 18 activos
 corte_mitades,2014-12-31
 liquidez_hoy,1.0
-aprendiz_rent_anual,0.12150995327045222
-aprendiz_volatilidad,0.11514920815010285
-aprendiz_sharpe,1.0566079579576046
-aprendiz_max_caida,-0.11378428485354841
+aprendiz_rent_anual,0.12150995327119118
+aprendiz_volatilidad,0.11514920810391949
+aprendiz_sharpe,1.0566079583421404
+aprendiz_max_caida,-0.11378428485354852
 aprendiz_meses_positivos,0.68
 aprendiz_anios,25.0
 ambicioso_rent_anual,0.09844483494124301
@@ -20,10 +20,10 @@ ambicioso_sharpe,0.5646219789898466
 ambicioso_max_caida,-0.557525135139503
 ambicioso_meses_positivos,0.64
 ambicioso_anios,25.0
-referencia_rent_anual,0.0806073816956645
-referencia_volatilidad,0.10492158713198531
-referencia_sharpe,0.7941637192541321
-referencia_max_caida,-0.3865059665439059
+referencia_rent_anual,0.08061233999474138
+referencia_volatilidad,0.10492051411008652
+referencia_sharpe,0.7942147900238244
+referencia_max_caida,-0.3865059665439058
 referencia_meses_positivos,0.61
 referencia_anios,25.0
 aprendiz_vs_azar,1.0
